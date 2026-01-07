@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.0 FATAL_ERROR)
+cmake_minimum_required(VERSION 3.5...4.2.1 FATAL_ERROR)
 
 project(dmc_unrar VERSION 1.7.0 LANGUAGES C)
 
